@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>상춘곡 수업노트</title>
+<meta name="description" content="정극인 「상춘곡」 교사용 강의 노트 · 원문 39행 상세 해설, 공간 이동 지도, 시어 분류 활동, 형성평가">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#20332d;--muted:#5f6f67;--paper:#fffefb;--back:#f5f5ee;--line:#dce1d8;--accent:#245d49;--accent2:#b0476a;--soft:#eef3ed;--warn:#fff4e5;--warn-line:#e8c48f;--ok:#e6f2ea;--bad:#fbeaea;
+font-family:'맑은 고딕','Malgun Gothic','Apple SD Gothic Neo',system-ui,sans-serif;color:var(--ink);background:var(--back);font-size:16px;line-height:1.8}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#e3ebe6;--muted:#a3b3aa;--paper:#18201d;--back:#111714;--line:#2f3b36;--accent:#7cc4a4;--accent2:#e88aa8;--soft:#1f2a26;--warn:#2b2418;--warn-line:#6b5530;--ok:#1d3027;--bad:#3a2225}}
+:root[data-theme="dark"]{--ink:#e3ebe6;--muted:#a3b3aa;--paper:#18201d;--back:#111714;--line:#2f3b36;--accent:#7cc4a4;--accent2:#e88aa8;--soft:#1f2a26;--warn:#2b2418;--warn-line:#6b5530;--ok:#1d3027;--bad:#3a2225}
+*{box-sizing:border-box}html{scroll-padding-top:90px}body{margin:0;background:var(--back);color:var(--ink)}
+a{color:var(--accent);text-underline-offset:4px}
+button,.chip{font:inherit;font-size:14px;cursor:pointer;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:6px;padding:7px 13px}
+button:hover{background:var(--soft)}button[aria-pressed="true"]{background:var(--accent);color:var(--paper);border-color:var(--accent)}
+:focus-visible{outline:3px solid #91b8a5;outline-offset:3px}
+.progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0;z-index:20}
+.topbar{position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line);background:var(--paper);padding:12px 28px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-weight:700;letter-spacing:-.03em}.actions{display:flex;gap:8px;flex-wrap:wrap}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}.seg button{border:0;border-radius:0;border-right:1px solid var(--line)}.seg button:last-child{border-right:0}
+.layout{max-width:1420px;margin:auto;display:grid;grid-template-columns:250px minmax(0,1fr);gap:44px;padding:38px 36px}
+.sidebar{position:sticky;top:100px;align-self:start;font-size:14px}.sidebar .label{color:var(--muted);font-size:12px;letter-spacing:.08em;margin-bottom:12px}
+.toc{display:grid;gap:5px}.toc a{text-decoration:none;color:var(--muted);padding:8px 10px;border-left:2px solid transparent;line-height:1.6}
+.toc a:hover,.toc a.active{color:var(--accent);background:var(--soft);border-color:var(--accent)}
+.sidebar .hint{font-size:12px;color:var(--muted);margin-top:30px}
+main{min-width:0;background:var(--paper);padding:40px 48px 64px;border:1px solid var(--line);border-radius:8px}
+h1,h2,h3{line-height:1.5;letter-spacing:-.04em}h1{font-size:30px;margin:8px 0 14px}
+h2{font-size:24px;margin:58px 0 22px;padding-top:15px;border-top:2px solid var(--accent)}h3{font-size:18px;margin:26px 0 12px}
+p{margin:10px 0;overflow-wrap:anywhere}.eyebrow{font-size:12px;letter-spacing:.12em;color:var(--accent)}.hero-meta{font-size:13px;color:var(--muted)}
+.lead{font-size:17px;padding:16px 20px;background:var(--soft);border-radius:6px;border-left:4px solid var(--accent)}
+.table-wrap{overflow-x:auto;margin:20px 0 28px;border:1px solid var(--line);border-radius:6px}
+table{width:100%;border-collapse:collapse;font-size:.94em}td,th{padding:12px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);border-right:1px solid var(--line);min-width:85px}
+th{background:var(--soft);font-weight:700}tr:last-child td{border-bottom:0}td:last-child,th:last-child{border-right:0}table.wide{min-width:560px}
+td:first-child{font-weight:700;white-space:nowrap}
+.verse{margin:20px 0 26px;border:1px solid var(--line);border-radius:6px;overflow:hidden;scroll-margin-top:96px}
+.verse header{padding:14px 22px;background:var(--soft);border-bottom:1px solid var(--line)}
+.verse .num{display:inline-block;font-size:12px;font-weight:700;color:var(--paper);background:var(--accent);border-radius:4px;padding:0 7px;margin-right:8px;vertical-align:2px}
+.verse .old{font-size:17px;font-weight:700;color:var(--accent);margin:0;font-family:'Noto Serif KR','함초롬바탕','HCR Batang',serif}
+.oldtxt{font-family:'Noto Serif KR','함초롬바탕','HCR Batang',serif}
+.verse .num{font-family:'맑은 고딕','Malgun Gothic',system-ui,sans-serif}
+.quiz-wrap{position:relative}
+.verse .mod{font-size:17px;font-weight:700;margin:0}
+.verse .old+.mod{font-size:15px;font-weight:400;color:var(--muted);margin-top:2px}
+body.mode-mod .verse .old,body.mode-old .verse .mod{display:none}
+body.mode-old .verse .old{color:var(--ink)}
+.verse-body{padding:10px 22px 14px}.verse-body p{margin:8px 0}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}.tag{font-size:12px;padding:1px 8px;border:1px solid var(--line);border-radius:999px;color:var(--muted)}
+.teaching{padding:10px 22px 14px;border-top:1px solid var(--line);font-size:.94em;background:var(--soft)}.teaching p{margin:4px 0}
+.hide-points .teaching{display:none}
+.part{font-size:21px;color:var(--accent);margin-top:40px}.part small{font-size:14px;color:var(--muted);font-weight:400;margin-left:6px}
+.tools{padding:20px;background:var(--soft);border-radius:6px;margin-bottom:28px}.tools>label{font-weight:700}
+.search-row{display:flex;gap:8px;margin-top:8px}.search-row button{flex-shrink:0;white-space:nowrap}
+input[type=search]{font:inherit;min-width:0;width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink)}
+#search-status{font-size:13px;color:var(--muted);margin:8px 0}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.filters button{font-size:13px;padding:4px 10px}
+.verse-index{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}.verse-index a{font-size:12px;text-align:center;min-width:33px;padding:2px 5px;border:1px solid var(--line);border-radius:4px;background:var(--paper);text-decoration:none}
+.toggle{display:flex;align-items:center;gap:7px;margin-top:14px;font-size:14px}.toggle input{width:16px;height:16px;accent-color:var(--accent)}
+mark{background:#ffe58a;color:#20332d;border-radius:2px}
+.callout{margin:18px 0;padding:14px 18px;border:1px solid var(--warn-line);background:var(--warn);border-radius:6px;font-size:.95em}
+.map{margin:20px 0;border:1px solid var(--line);border-radius:6px;padding:12px;background:var(--paper)}
+.map svg{width:100%;height:auto;display:block}.map a{cursor:pointer}
+.map .node rect{fill:var(--soft);stroke:var(--accent);stroke-width:1.5}.map .node:hover rect{fill:var(--accent)}.map .node:hover text{fill:var(--paper)}
+.map text{fill:var(--ink);font-family:inherit}.map .sub{fill:var(--muted);font-size:12px}.map .arrow{stroke:var(--accent);stroke-width:2;fill:none}
+.map .end rect{fill:var(--paper);stroke:var(--accent2);stroke-dasharray:5 4}
+.sort-area{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+.bin{border:2px dashed var(--line);border-radius:8px;padding:12px;min-height:90px}.bin h4{margin:0 0 8px;font-size:15px}
+.bin.nature{border-color:var(--accent)}.bin.world{border-color:var(--accent2)}
+.pool{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.word{font:inherit;font-size:14px;padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.word.right{background:var(--ok);border-color:var(--accent)}.word.wrong{background:var(--bad);border-color:var(--accent2)}
+.word.sel{outline:3px solid var(--accent)}
+details{border:1px solid var(--line);border-radius:6px;margin:10px 0;background:var(--paper)}
+summary{cursor:pointer;padding:12px 16px;font-weight:700}details[open] summary{border-bottom:1px solid var(--line);background:var(--soft)}
+details .ans{padding:10px 16px 14px}
+.quiz-item{border:1px solid var(--line);border-radius:6px;padding:14px 18px;margin:14px 0}
+.quiz-item .q{font-weight:700;margin:0 0 8px}.opts{display:grid;gap:6px}
+.opts button{text-align:left;width:100%}.opts button.correct{background:var(--ok);border-color:var(--accent)}.opts button.incorrect{background:var(--bad);border-color:var(--accent2)}
+.explain{font-size:.94em;color:var(--muted);margin-top:8px}
+.score{position:sticky;bottom:12px;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;background:var(--paper);border:1px solid var(--accent);border-radius:8px;margin-top:18px}
+.end{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+[hidden]{display:none!important}
+@media(max-width:1000px){.layout{grid-template-columns:195px minmax(0,1fr);gap:20px;padding:24px 18px}main{padding:28px}.topbar{padding:10px 18px}}
+@media(max-width:720px){.layout{display:block;padding:16px}.sidebar{position:static;padding:4px 0 18px}.toc{grid-template-columns:repeat(2,minmax(0,1fr));gap:2px}.sidebar .hint{display:none}
+main{padding:22px 16px}.topbar{position:static;align-items:flex-start;padding:12px 16px;flex-direction:column}.actions{gap:6px}h1{font-size:24px}h2{font-size:21px;margin-top:40px}
+.verse header,.verse-body,.teaching{padding-left:15px;padding-right:15px}td,th{padding:10px}.tools{padding:14px}.sort-area{grid-template-columns:1fr}td:first-child{white-space:normal}}
+@media print{body{background:#fff;color:#000}.progress,.topbar,.sidebar,.tools,.end,.no-print,.score{display:none!important}.layout{display:block;padding:0}main{padding:0;border:0}
+h2,h3{break-after:avoid}.verse,.quiz-item{break-inside:avoid}.table-wrap{overflow:visible}.hide-points .teaching{display:block}main .verse[hidden]{display:block!important}details .ans{display:block}@page{size:A4;margin:17mm}}
+</style>
+</head>
+<body class="mode-both">
+<div class="progress" id="progress"></div>
+<div class="topbar">
+  <div class="brand">상춘곡 · 수업노트</div>
+  <div class="actions">
+    <div class="seg" role="group" aria-label="원문 표기">
+      <button data-mode="both" aria-pressed="true">원문+현대어</button>
+      <button data-mode="old" aria-pressed="false">원문</button>
+      <button data-mode="mod" aria-pressed="false">현대어</button>
+    </div>
+    <button id="font-down" aria-label="글자 작게">글자 −</button>
+    <button id="font-up" aria-label="글자 크게">글자 +</button>
+    <button id="theme" aria-label="화면 테마 전환">테마</button>
+    <button id="print-page">인쇄 / PDF</button>
+  </div>
+</div>
+<div class="layout">
+<aside class="sidebar">
+  <div class="label">강의 목차</div>
+  <nav class="toc" aria-label="강의 목차">
+    <a href="#s1">1. 작품 개관</a>
+    <a href="#s2">2. 구성과 공간 이동</a>
+    <a href="#s3">3. 원문 상세 해설</a>
+    <a href="#s4">4. 통합 강의 포인트</a>
+    <a href="#s5">5. 활동: 시어 분류</a>
+    <a href="#s6">6. 확인 질문</a>
+    <a href="#s7">7. 형성평가</a>
+    <a href="#s8">8. 지도상 유의점</a>
+    <a href="#s9">9. 표기 기준·자료 검토</a>
+  </nav>
+  <p class="hint">원문은 《불우헌집》 수록본(위키문헌 전사)을 기준으로 39행 79구를 모두 실었습니다. 상단 버튼으로 원문·현대어 표시를 바꿀 수 있습니다.</p>
+</aside>
+
+<main id="main-content">
+<header>
+  <p class="eyebrow">고전문학 · 가사</p>
+  <h1>정극인 「상춘곡(賞春曲)」<br>교사용 강의 노트 · 원문 39행 상세 해설</h1>
+  <p class="hero-meta">원문 대조 · 공간 이동 지도 · 시어 분류 활동 · 형성평가 10문항 · 자료 검토표 포함</p>
+</header>
+<p class="lead">벼슬에서 물러난 화자가 초가에서 정자, 시냇가, 산봉우리로 옮겨 가며 봄 경치를 즐기고, 끝내 부귀공명보다 청풍명월을 벗 삼는 안빈낙도의 삶에 만족한다. <strong>공간이 넓어질수록 흥이 고조되고, 결사에서 그 흥이 삶의 태도로 정리된다</strong>는 흐름으로 읽는다.</p>
+
+<h2 id="s1">1. 작품 개관</h2>
+<div class="table-wrap"><table>
+<tr><td>작자</td><td>정극인(丁克仁, 1401~1481). 호는 불우헌(不憂軒). 1470년(성종 1) 나이를 이유로 벼슬을 사양하고 전라도 태인(현 정읍)으로 돌아가 후진을 가르쳤다. 태인은 처가가 있던 곳으로, 그의 출신지는 광주(廣州)이다.</td></tr>
+<tr><td>출전</td><td>《불우헌집(不憂軒集)》 권2. 문집은 후손이 1786년(정조 10)에 편집·간행했다.</td></tr>
+<tr><td>갈래</td><td>가사. 양반가사·은일가사·강호한정가로 분류한다. 마지막 행이 시조 종장과 닮아 정격 가사로 본다.</td></tr>
+<tr><td>형식</td><td>3·4조, 4·4조를 주조로 한 4음보 연속체. 2음보를 1구로 셈하면 모두 79구이다(39행, 12행만 3구).</td></tr>
+<tr><td>제목</td><td>賞(즐기며 감상하다)·春(봄)·曲(노래). 봄 경치를 즐기며 감상하는 노래.</td></tr>
+<tr><td>화자</td><td>벼슬을 떠나 자연에 묻혀 사는 사대부. 속세 사람들(홍진에 묻힌 분네)과 이웃을 부르며 자신의 삶을 자랑한다.</td></tr>
+<tr><td>주제</td><td>봄 경치의 완상과 안빈낙도(安貧樂道)하는 삶의 즐거움.</td></tr>
+<tr><td>성격</td><td>서정적·묘사적·예찬적·낙천적.</td></tr>
+<tr><td>표현</td><td>대구·설의·영탄·의인·직유, 감정 이입과 주객전도, 고사 인용. 공간 이동에 따라 시상이 전개된다(4장 표 참조).</td></tr>
+<tr><td>의의</td><td>강호가도(江湖歌道)를 노래한 양반 가사의 앞자리에 놓이는 작품으로, 전통적으로 가사 문학의 효시로 평가되어 왔다. 후대 「면앙정가」, 「성산별곡」 같은 강호 가사에 영향을 준 것으로 본다. 다만 효시 여부와 작자에 대해서는 학계의 이견이 있다(9장).</td></tr>
+</table></div>
+
+<h2 id="s2">2. 구성과 공간 이동</h2>
+<div class="table-wrap"><table class="wide">
+<tr><th scope="col">단락</th><th scope="col">행</th><th scope="col">장면</th><th scope="col">내용</th><th scope="col">정서·태도</th></tr>
+<tr><td>서사</td><td>1~6</td><td>① 풍월주인</td><td>속세 사람들을 불러 자연에 묻혀 사는 자신의 삶을 자랑한다.</td><td>자부심</td></tr>
+<tr><td>본사 1<br>(춘경)</td><td>7~16</td><td>② 가려춘경<br>③ 소요음영</td><td>봄 경치를 감상하며 물아일체의 흥을 느끼고, 사립문·정자를 거닐며 한가로움의 참맛을 누린다.</td><td>감탄, 흥취, 한적</td></tr>
+<tr><td>본사 2<br>(상춘)</td><td>17~35</td><td>④ 산수 구경<br>⑤ 음주자적<br>⑥ 등고부감</td><td>이웃에게 산수 구경을 권하고, 술을 마시며 시냇가에서 풍류를 즐긴 뒤, 산봉우리에 올라 봄 들판을 내려다본다.</td><td>흥의 고조, 이상향 연상</td></tr>
+<tr><td>결사</td><td>36~39</td><td>⑦ 수분행락</td><td>부귀공명을 멀리하고 청풍명월을 벗 삼아 단표누항에서도 만족하며 산다.</td><td>안빈낙도, 만족</td></tr>
+</table></div>
+<p>장면 이름 ①~⑦은 한국민족문화대백과사전의 장면 구분을 따랐다. 4단 구성(서사·춘경·상춘·결사)으로 가르치되, 교재에 따라 서사·본사·결사 3단으로 묶기도 한다는 점을 알려 준다.</p>
+
+<h3>공간 이동 지도 <span class="hero-meta">(칸을 누르면 해당 행으로 이동)</span></h3>
+<div class="map">
+<svg viewBox="0 0 760 300" role="img" aria-labelledby="map-title">
+<title id="map-title">수간모옥에서 시비·정자, 시냇가, 봉두로 올라가며 시야가 넓어지는 공간 이동도</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#245d49"/></marker></defs>
+<line x1="20" y1="280" x2="740" y2="280" stroke="currentColor" opacity=".2"/>
+<text x="20" y="296" class="sub">좁은 공간 · 낮은 곳</text><text x="740" y="296" class="sub" text-anchor="end">넓은 시야 · 높은 곳</text>
+<a href="#v05" class="node"><rect x="20" y="200" width="150" height="62" rx="8"/><text x="95" y="226" text-anchor="middle" font-weight="700">수간모옥</text><text x="95" y="248" text-anchor="middle" class="sub">1~6행 · 풍월주인</text></a>
+<a href="#v14" class="node"><rect x="200" y="150" width="150" height="62" rx="8"/><text x="275" y="176" text-anchor="middle" font-weight="700">시비 · 정자</text><text x="275" y="198" text-anchor="middle" class="sub">14~16행 · 소요음영</text></a>
+<a href="#v27" class="node"><rect x="380" y="100" width="150" height="62" rx="8"/><text x="455" y="126" text-anchor="middle" font-weight="700">시냇가</text><text x="455" y="148" text-anchor="middle" class="sub">17~30행 · 풍류, 무릉</text></a>
+<a href="#v32" class="node"><rect x="560" y="50" width="170" height="62" rx="8"/><text x="645" y="76" text-anchor="middle" font-weight="700">봉두(산봉우리)</text><text x="645" y="98" text-anchor="middle" class="sub">31~35행 · 천촌만락</text></a>
+<path class="arrow" d="M170 220 L198 196" marker-end="url(#ah)"/><path class="arrow" d="M350 170 L378 146" marker-end="url(#ah)"/><path class="arrow" d="M530 120 L558 96" marker-end="url(#ah)"/>
+<a href="#v36" class="node end"><rect x="560" y="180" width="170" height="62" rx="8"/><text x="645" y="206" text-anchor="middle" font-weight="700">결사: 삶의 태도</text><text x="645" y="228" text-anchor="middle" class="sub">36~39행 · 안빈낙도</text></a>
+<path class="arrow" d="M645 112 L645 176" marker-end="url(#ah)" stroke-dasharray="4 4"/>
+</svg>
+</div>
+<p><strong>핵심 연결</strong> 공간 확장(초가 → 봉두)은 시야의 확장이자 흥의 고조이다. 봉두에서 세상을 내려다본 화자는 결사에서 바깥 경치가 아닌 자신의 삶의 태도로 시선을 거두어들인다.</p>
+
+<h2 id="s3">3. 원문 상세 해설</h2>
+<div class="tools no-print">
+  <label for="verse-search">39행 검색</label>
+  <div class="search-row"><input id="verse-search" type="search" placeholder="원문·현대어·어휘·해설 검색 (예: 대구, 고사, 나조ᄒᆡ)" autocomplete="off"><button id="search-clear" type="button">초기화</button></div>
+  <div class="filters" id="filters" role="group" aria-label="단락 필터">
+    <button data-part="all" aria-pressed="true">전체</button>
+    <button data-part="서사" aria-pressed="false">서사</button>
+    <button data-part="본사 1" aria-pressed="false">본사 1</button>
+    <button data-part="본사 2" aria-pressed="false">본사 2</button>
+    <button data-part="결사" aria-pressed="false">결사</button>
+  </div>
+  <p id="search-status" role="status" aria-live="polite">전체 39행</p>
+  <nav class="verse-index" id="verse-index" aria-label="행 바로가기"></nav>
+  <label class="toggle"><input id="point-toggle" type="checkbox" checked> 강의 포인트 표시</label>
+</div>
+<p>번호는 행 번호이다(1행 = 4음보, 2구). 각 행은 원문 → 현대어 → 풀이 → 어휘 → 해설 → 포인트 순으로 읽는다. 현대어는 원문의 짜임을 살린 옮김이고, 풀이는 생략된 주어·목적어를 문맥에 맞게 보충한 해석이다.</p>
+<div id="verses"></div>
+
+<h2 id="s4">4. 통합 강의 포인트</h2>
+<h3>대립하는 두 공간</h3>
+<div class="table-wrap"><table class="wide">
+<tr><th scope="col">구분</th><th scope="col">시어</th><th scope="col">의미</th></tr>
+<tr><td>자연(지향)</td><td>산림, 수간모옥, 벽계수, 송죽, 풍월주인, 청풍명월, 단표누항, 무릉</td><td>화자가 머무는 공간이자 지향하는 가치. 물질적으로는 소박하지만 정신적으로 충만하다.</td></tr>
+<tr><td>속세(거부)</td><td>홍진, 공명, 부귀</td><td>화자가 떠나온 공간과 가치. 1행의 '홍진에 묻힌 분네'와 36행의 '공명·부귀'가 처음과 끝에서 호응한다.</td></tr>
+</table></div>
+
+<h3>표현 기법 한눈에 보기</h3>
+<div class="table-wrap"><table class="wide">
+<tr><th scope="col">기법</th><th scope="col">해당 행</th><th scope="col">효과</th></tr>
+<tr><td>대구</td><td>8–9 · 10 · 14 · 18 · 19 · 23 · 26 · 36</td><td>봄 경치와 풍류 활동을 나란히 놓아 리듬감을 만들고 즐거움이 끝없이 이어짐을 보여 준다.</td></tr>
+<tr><td>설의</td><td>1 · 4 · 10 · 13 · 30 · 37 · 39</td><td>답이 정해진 물음으로 자연 속 삶에 대한 자부심과 예찬을 강조한다.</td></tr>
+<tr><td>영탄</td><td>6 · 9 · 35</td><td>봄 경치와 풍월주인이 된 기쁨에 대한 감격을 직접 드러낸다.</td></tr>
+<tr><td>감정 이입 · 의인</td><td>12</td><td>봄기운에 겨운 화자의 흥을 새의 교태로운 울음에 실어 표현한다.</td></tr>
+<tr><td>주객전도 · 의인</td><td>36</td><td>화자가 부귀공명을 멀리한 것을 부귀공명이 화자를 꺼린다고 뒤집어 초연함을 드러낸다.</td></tr>
+<tr><td>직유</td><td>34</td><td>안개·노을·햇빛이 어우러진 들판을 수놓은 비단에 빗대어 화려함을 강조한다.</td></tr>
+<tr><td>대유</td><td>6 · 37</td><td>바람과 달(풍월, 청풍명월)이라는 일부로 자연 전체를 가리킨다.</td></tr>
+<tr><td>돈호 · 청유</td><td>1 · 17</td><td>1행은 속세 사람을, 17행은 이웃을 불러 독백을 대화처럼 펼친다.</td></tr>
+<tr><td>감각적 이미지</td><td>8 · 9 (시각·색채) · 12 (청각) · 22 (촉각) · 23 (후각·시각)</td><td>다양한 감각으로 봄의 생동감을 전달한다.</td></tr>
+</table></div>
+
+<h3>고사(故事) 정리</h3>
+<div class="table-wrap"><table class="wide">
+<tr><th scope="col">시어</th><th scope="col">행</th><th scope="col">출처·인물</th><th scope="col">작품 속 기능</th></tr>
+<tr><td>욕기(浴沂)</td><td>18</td><td>《논어》 〈선진〉, 증점(曾點)</td><td>늦봄에 기수에서 목욕하고 바람 쐬며 노래하겠다는 증점의 소박한 뜻. 화자의 풍류에 유학적 정당성을 부여한다.</td></tr>
+<tr><td>갈건(葛巾)</td><td>20</td><td>도연명(陶淵明)</td><td>도연명이 두건으로 술을 걸렀다는 일화. 격식에 얽매이지 않는 은자의 소탈함.</td></tr>
+<tr><td>무릉(武陵)</td><td>29–30</td><td>도연명 「도화원기」</td><td>떠내려오는 복숭아꽃이 이상향을 떠올리게 하며, 현재 공간을 이상향과 겹쳐 놓는다.</td></tr>
+<tr><td>단표누항(簞瓢陋巷)</td><td>38</td><td>《논어》 〈옹야〉, 안회(顔回)</td><td>가난 속에서도 즐거움을 잃지 않은 안회의 삶. 화자가 지향하는 안빈낙도의 근거이다.</td></tr>
+</table></div>
+
+<h3>함께 읽으면 좋은 작품</h3>
+<div class="table-wrap"><table class="wide">
+<tr><th scope="col">작품</th><th scope="col">공통점</th><th scope="col">차이점</th></tr>
+<tr><td>송순 「면앙정가」</td><td>자연 속 정자를 중심으로 경치와 풍류를 노래하는 강호 가사.</td><td>결말에서 '역군은(亦君恩)이샷다'라며 임금의 은혜를 말한다. 「상춘곡」의 결사에는 연군의 표현이 없다.</td></tr>
+<tr><td>정철 「성산별곡」</td><td>계절에 따른 자연 경치와 은거의 풍류를 노래한다.</td><td>성산의 주인과 손님의 문답 구조를 취하고 사계절을 두루 다룬다. 「상춘곡」은 봄 한 계절에 집중한다.</td></tr>
+<tr><td>박인로 「누항사」</td><td>'누항'에서 안빈낙도를 지향한다.</td><td>임진왜란 뒤 실제 가난에 시달리는 삶이 구체적으로 그려져, 이념과 현실의 갈등이 드러난다. 「상춘곡」의 단표누항은 갈등 없는 이상적 태도로 제시된다.</td></tr>
+<tr><td>정철 「장진주사」</td><td>꽃을 꺾어 술잔 수를 세는 발상(21행)이 비슷하다.</td><td>인생의 무상함을 들어 술을 권하는 권주가이다. 「상춘곡」의 술은 자연 속 흥취의 매개이다.</td></tr>
+</table></div>
+
+<h2 id="s5">5. 활동: 시어 분류</h2>
+<p class="no-print">시어를 하나 고른 뒤 '자연' 또는 '속세' 칸을 누르세요. 맞으면 초록, 틀리면 분홍으로 표시됩니다.</p>
+<div class="no-print">
+<div class="pool" id="pool"></div>
+<div class="sort-area">
+  <div class="bin nature" data-bin="n" tabindex="0" role="button" aria-label="자연 칸에 넣기"><h4>자연 · 지향하는 삶</h4><div class="pool"></div></div>
+  <div class="bin world" data-bin="w" tabindex="0" role="button" aria-label="속세 칸에 넣기"><h4>속세 · 거부하는 삶</h4><div class="pool"></div></div>
+</div>
+<p id="sort-status" role="status" aria-live="polite"></p>
+<button id="sort-reset" type="button">다시 하기</button>
+</div>
+<p class="callout"><strong>토론 질문</strong> '단표누항'은 가난한 삶인데 왜 '자연' 쪽에 넣을까? → 화자에게 가난은 자연 속 청빈한 삶의 일부이며, 부귀공명과 대비되는 긍정적 가치이기 때문이다.</p>
+
+<h2 id="s6">6. 수업 중 확인 질문과 답변 방향</h2>
+<details><summary>1. '산일이 적적한데', '알 이 없이 혼자로다'는 외로움의 슬픔인가? (15–16행)</summary><div class="ans">아니다. 속세의 소란이 없는 고요함이며, 남들이 모르는 참맛을 홀로 누리는 자부심이다. 4행의 '지락을 모를 것인가'와 연결해 설명한다.</div></details>
+<details><summary>2. 12행 새의 '교태'와 13행 '물아일체'는 어떤 관계인가?</summary><div class="ans">12행은 화자의 흥을 새에게 옮겨 실은 감정 이입이고, 13행은 그 결과 새의 흥과 나의 흥이 다르지 않다는 합일의 선언이다. 감정 이입 → 물아일체의 순서로 정리한다.</div></details>
+<details><summary>3. 이웃에게 산수 구경을 가자고 했는데 왜 27행에서는 '혼자' 앉는가?</summary><div class="ans">17행의 권유는 혼자 즐기기 아까운 마음의 표현이며, 실제 동행 여부는 본문에서 확인되지 않는다. 자연을 즐기는 중심은 끝까지 화자이다. 이웃이 동행했다고 단정하지 않는다.</div></details>
+<details><summary>4. 30행의 '무릉'은 실제로 무릉도원에 갔다는 뜻인가?</summary><div class="ans">아니다. 떠내려오는 복숭아꽃(29행)을 보고 도화원기를 떠올린 것으로, 현재 공간이 이상향처럼 아름답다는 예찬이다. 이상향이 먼 곳이 아니라 화자 곁에 있다는 점이 핵심이다.</div></details>
+<details><summary>5. 36행에서 공명과 부귀가 '나를 꺼린다'는 것은 화자가 출세하지 못했다는 한탄인가?</summary><div class="ans">아니다. 화자가 스스로 멀리한 것을 뒤집어 말한 주객전도이다. 원망이 아니라 세속적 가치에 대한 여유 있는 초연함이다.</div></details>
+<details><summary>6. 「상춘곡」이 '정격 가사'인 근거는?</summary><div class="ans">마지막 39행이 '아모타(3) / 백년행락이(5) / 이만ᄒᆞᆫᄃᆞᆯ(4) / 엇지ᄒᆞ리(4)'로 시조 종장의 음수율(3·5·4·4)과 비슷하기 때문이다.</div></details>
+
+<h2 id="s7">7. 형성평가</h2>
+<p class="no-print">문항마다 답을 고르면 바로 정답과 해설이 나옵니다. 인쇄 시에는 문항만 출력됩니다.</p>
+<div class="quiz-wrap"><div id="quiz"></div>
+<div class="score no-print"><span id="score-text">0 / 10 문항 풀이</span><button id="quiz-reset" type="button">처음부터</button></div></div>
+
+<h2 id="s8">8. 지도상 유의점</h2>
+<p>'최초의 가사', '가사 문학의 효시'는 전통적인 평가로 소개하되, 학계에 이견(나옹화상 「서왕가」 효시설, 작자 문제)이 있다는 점을 함께 알려 준다. 단정적으로 외우게 하지 않는다.</p>
+<p>'고향으로 돌아왔다'보다 '향리 태인으로 돌아왔다'라고 설명한다. 태인은 처가가 있던 곳이며, 정극인의 출신지는 광주이다.</p>
+<p>본문에 '새벽'이라는 시점은 나오지 않는다. 시간 표현은 '석양리'(8행), '오늘·내일'(18행), '아침·저녁'(19행)이다.</p>
+<p>'적적하다', '혼자로다'를 고독의 슬픔으로 읽지 않는다. 이 작품의 정서는 처음부터 끝까지 낙천적이다.</p>
+<p>고어의 형태가 현대어와 같아도 뜻이 다른 경우를 주의한다. 하다(많다, 3행), 조ᄒᆞ다(깨끗하다, 28행), 지다(배다/떨어지다, 23행), ᄆᆞᆯ다(마름질하다, 10행).</p>
+<p>화자의 안빈낙도를 '가난이 아름답다'는 교훈으로 일반화하지 않는다. 경제적 기반이 있는 사대부의 이상적 태도라는 점을 「누항사」와 비교해 볼 수 있다.</p>
+
+<h2 id="s9">9. 표기 기준과 자료 검토</h2>
+<div class="table-wrap"><table>
+<tr><td>원문</td><td>《불우헌집》 수록본을 전사한 위키문헌 「상춘곡」을 기준으로 했다. 위키문헌의 '錄樣芳草'(9행)는 오기로 보고 '綠楊芳草'로 바로잡았다. 아래아(ᆞ) 등 옛 글자는 그대로 두었다.</td></tr>
+<tr><td>현대어</td><td>원문의 어순과 어미를 되도록 살렸다. 교과서·EBS 교재의 현대어 표기와 조금씩 다를 수 있으므로, 시험 대비에는 사용 교재의 제시문 표기를 우선한다.</td></tr>
+<tr><td>구성</td><td>4단 구성과 장면 ①~⑦은 한국민족문화대백과사전 「상춘곡」 항목을 따랐다.</td></tr>
+<tr><td>작자·연대</td><td>정극인 작으로 가르치되, 학계에는 작자 의문설이 있다. 문집이 300여 년 뒤(1786)에 간행되었고, 어휘가 15세기 말과 다르며, 형식이 최초의 작품으로 보기에 너무 정제되어 있다는 점 등이 그 근거로 거론된다. 반면 내용이 정극인의 행장·시문과 맞고, 1470년 치사·귀향 무렵의 심정과 어울린다는 견해도 있다.</td></tr>
+</table></div>
+
+<h3>참고 블로그 해설과 원전 대조 결과</h3>
+<p>수업 자료의 출발점으로 삼은 블로그 해설을 원문과 백과사전에 비추어 검토하고, 이 노트에서는 아래와 같이 바로잡거나 보완했다.</p>
+<div class="table-wrap"><table class="wide">
+<tr><th scope="col">항목</th><th scope="col">블로그 서술</th><th scope="col">검토 결과 · 이 노트의 처리</th></tr>
+<tr><td>11행</td><td>'한사롭다'</td><td>원문은 '헌ᄉᆞᄅᆞᆸ다'. '헌사롭다'로 옮기고 '야단스럽다·호화롭다'로 풀이했다.</td></tr>
+<tr><td>8행</td><td>'화 행화는'</td><td>'도화 행화는'의 오탈자로 보고 바로잡았다.</td></tr>
+<tr><td>30행</td><td>'저 산이 거기인고'</td><td>원문 '져 ᄆᆡ이 긘 거인고'. 'ᄆᆡ'는 대개 '들(野)'로 풀이하므로 '저 들이 그것인가'로 옮기고 자료 간 차이를 밝혔다.</td></tr>
+<tr><td>4행</td><td>'지락을 모르는가'</td><td>원문은 'ᄆᆞᄅᆞᆯ 것가'. '모를 것인가'로 옮겼다.</td></tr>
+<tr><td>감상</td><td>'새벽에 일어나 산과 시냇가를 거닐며'</td><td>본문에 새벽 시점은 없다. 시간 표현은 석양·오늘·내일·아침·저녁이다.</td></tr>
+<tr><td>배경</td><td>'최초의 양반 가사'로 확정</td><td>전통적 평가로 소개하고, 효시·작자 논란을 함께 실었다.</td></tr>
+<tr><td>배경</td><td>'고향으로 돌아온 화자'</td><td>정극인은 광주 출신이며 태인은 처가 연고지이다. '향리 태인'으로 서술했다.</td></tr>
+</table></div>
+
+<p><strong>참고 자료</strong><br>
+위키문헌 「상춘곡」. <a href="https://ko.wikisource.org/wiki/%EC%83%81%EC%B6%98%EA%B3%A1" target="_blank" rel="noopener noreferrer">https://ko.wikisource.org/wiki/상춘곡</a><br>
+한국학중앙연구원, 한국민족문화대백과사전 「상춘곡」(정익섭 집필). <a href="https://encykorea.aks.ac.kr/Article/E0027375" target="_blank" rel="noopener noreferrer">https://encykorea.aks.ac.kr/Article/E0027375</a><br>
+한국민족문화대백과사전 「정극인」. <a href="https://encykorea.aks.ac.kr/Article/E0050008" target="_blank" rel="noopener noreferrer">https://encykorea.aks.ac.kr/Article/E0050008</a><br>
+한국민족문화대백과사전 「불우헌집」. <a href="https://encykorea.aks.ac.kr/Article/E0025015" target="_blank" rel="noopener noreferrer">https://encykorea.aks.ac.kr/Article/E0025015</a><br>
+국어교사박전현, 「상춘곡」 해설(네이버 블로그). <a href="https://blog.naver.com/9594jh/224312404914" target="_blank" rel="noopener noreferrer">https://blog.naver.com/9594jh/224312404914</a></p>
+<footer class="end">「규원가」 수업노트의 틀을 이어 제작한 「상춘곡」 웹 열람본 · 원문·현대어 전환, 공간 이동 지도, 시어 분류, 형성평가 추가</footer>
+</main>
+</div>
+
+<script>
+const VERSES=[
+{n:1,p:"서사",o:"紅塵에 뭇친 분네 이내 生涯 엇더ᄒᆞᆫ고",m:"홍진(紅塵)에 묻힌 분네 이내 생애(生涯) 어떠한고",g:"속세에 묻혀 사는 분들이여, 이 나의 삶이 어떠한가.",v:[["홍진","붉은 먼지. 번거롭고 어지러운 속세."],["분네","'분'을 조금 높여 이르는 말."],["이내","'나의'를 강조한 말."]],x:"첫 행부터 속세 사람들을 불러 세워 자신의 삶과 견주게 한다. '어떠한고'는 답을 묻기보다 '내 삶이 낫지 않으냐'는 자부를 담은 물음이다. 홍진(속세)과 화자가 사는 자연의 대립이 작품 전체의 틀이 된다.",t:"청자 '홍진에 묻힌 분네'는 실제 대화 상대라기보다 화자의 자부심을 드러내려고 설정한 대상이다.",k:["돈호","설의","대조"]},
+{n:2,p:"서사",o:"녯사ᄅᆞᆷ 風流ᄅᆞᆯ 미ᄎᆞᆯ가 ᄆᆞᆺ 미ᄎᆞᆯ가",m:"옛사람 풍류(風流)를 미칠까 못 미칠까",g:"옛사람들의 풍류에 내가 미칠까, 못 미칠까.",v:[["풍류","자연을 벗하며 멋스럽게 노니는 일."],["미ᄎᆞᆯ가","미칠까. 어떤 수준에 이를까."]],x:"겉으로는 겸손한 물음이지만, 옛 은자들과 자신을 나란히 놓는 것 자체가 자부심이다. 뒤에 나오는 증점(욕기), 도연명(갈건·무릉), 안회(단표누항)의 고사가 이 '옛사람'의 구체적 모습이다.",t:"겸양의 형식과 자부의 내용이 함께 있다는 점을 짚는다.",k:["설의"]},
+{n:3,p:"서사",o:"天地間 男子 몸이 날만ᄒᆞᆫ 이 하건마ᄂᆞᆫ",m:"천지간(天地間) 남자(男子) 몸이 나만 한 이 많건마는",g:"세상에 남자로 태어난 몸으로 나만 한 사람이 많건마는,",v:[["하다","(옛말) 많다. '하건마ᄂᆞᆫ'은 '많건마는'."],["날만ᄒᆞᆫ","나만 한."]],x:"원문의 '하다'는 오늘날의 '하다'가 아니라 '많다'라는 뜻의 옛말이다. 4행과 이어져 한 문장을 이룬다.",t:"고어 '하다(多)'는 자주 묻는 어휘이므로 원문 표기와 함께 확인시킨다.",k:["고어"]},
+{n:4,p:"서사",o:"山林에 뭇쳐 이셔 至樂을 ᄆᆞᄅᆞᆯ 것가",m:"산림(山林)에 묻혀 있어 지락(至樂)을 모를 것인가",g:"(어찌하여 그들은) 산림에 묻혀 사는 지극한 즐거움을 모르는 것인가.",v:[["산림","산과 숲. 벼슬하지 않고 은거하는 곳."],["지락","지극한 즐거움."]],x:"3~4행은 '나만 한 사람이 많은데도 그들은 산림에 묻혀 사는 지극한 즐거움을 모른단 말인가'로 읽는 것이 일반적이다. 자연 속 삶의 가치를 아는 이는 자신뿐이라는 자부가 16행 '알 이 없이 혼자로다'와 호응한다.",t:"해설서에 따라 '(나는) 산림에 묻혀 지락을 모르겠는가'로 풀기도 한다. 어느 쪽이든 자연 속 삶에 대한 자부심이라는 핵심은 같다.",k:["설의"]},
+{n:5,p:"서사",o:"數間茅屋을 碧溪水 앏픠 두고",m:"수간모옥(數間茅屋)을 벽계수(碧溪水) 앞에 두고",g:"몇 칸짜리 초가집을 푸른 시냇물 앞에 지어 두고,",v:[["수간모옥","몇 칸 안 되는 초가."],["벽계수","푸른 시냇물."],["앏픠","앞에."]],x:"작고 소박한 집과 맑은 자연이 맞붙어 있다. 물질의 빈약함(수간모옥)과 자연의 풍요(벽계수)가 함께 놓여 결사의 '단표누항'까지 이어지는 청빈의 이미지를 만든다. 공간 이동의 출발점이다.",t:"공간 이동(수간모옥 → 시비·정자 → 시냇가 → 봉두)을 칠판에 그려 두고 시작하면 이후 정리가 쉽다.",k:["공간 이동","시각적 이미지"]},
+{n:6,p:"서사",o:"松竹 鬱鬱裏예 風月主人 되여셔라",m:"송죽(松竹) 울울리(鬱鬱裏)에 풍월주인(風月主人) 되었어라",g:"소나무와 대나무가 빽빽이 우거진 속에서 바람과 달의 주인이 되었구나.",v:[["울울리","빽빽하게 우거진 속."],["풍월주인","맑은 바람과 밝은 달, 곧 자연을 즐기는 주인."]],x:"송죽은 지조를 상징하는 자연물로 선비의 공간을 표시한다. '풍월'은 바람과 달이라는 일부로 자연 전체를 가리키는 대유이며, '되었어라'의 영탄으로 서사가 마무리된다.",t:"서사(1~6행)의 정서를 '자부심·만족감'으로 정리하게 한다.",k:["대유","영탄"]},
+{n:7,p:"본사 1",o:"엇그제 겨을 지나 새봄이 도라오니",m:"엊그제 겨울 지나 새봄이 돌아오니",g:"엊그제 겨울이 지나고 새봄이 돌아오니,",v:[["엊그제","바로 며칠 전."]],x:"계절적 배경(봄)을 제시하며 본격적인 봄 경치 묘사로 들어간다.",t:"7행과 35행의 '엊그제'를 연결하면 겨울에서 봄으로의 변화가 본사 전체를 감싸는 틀임을 보여 줄 수 있다.",k:["계절 배경"]},
+{n:8,p:"본사 1",o:"桃花杏花ᄂᆞᆫ 夕陽裏예 퓌여 잇고",m:"도화(桃花) 행화(杏花)는 석양리(夕陽裏)에 피어 있고",g:"복숭아꽃과 살구꽃은 지는 햇빛 속에 피어 있고,",v:[["도화·행화","복숭아꽃과 살구꽃."],["석양리","지는 해의 빛 속."]],x:"붉은 꽃과 석양빛이 어우러진 시각적 이미지이다. 9행과 짝을 이루어 대구를 형성한다.",t:"",k:["대구","시각적 이미지"]},
+{n:9,p:"본사 1",o:"綠楊芳草ᄂᆞᆫ 細雨 中에 프르도다",m:"녹양방초(綠楊芳草)는 세우(細雨) 중에 푸르도다",g:"푸른 버들과 향기로운 풀은 가랑비 속에 푸르구나.",v:[["녹양방초","푸른 버드나무와 향기로운 풀."],["세우","가랑비."]],x:"8행의 '도화행화–석양리'와 9행의 '녹양방초–세우 중'이 맞선다. 붉은색과 푸른색의 색채 대비가 봄의 화사함을 더한다.",t:"8·9행은 대구와 색채 대비를 함께 물을 수 있는 대표 구절이다.",k:["대구","색채 대비","영탄"]},
+{n:10,p:"본사 1",o:"칼로 ᄆᆞᆯ아 낸가 붓으로 그려 낸가",m:"칼로 마름질해 낸가 붓으로 그려 낸가",g:"(조물주가) 칼로 재단해 만들었는가, 붓으로 그려 냈는가.",v:[["ᄆᆞᆯ아","'마르다(옷감 따위를 치수에 맞게 자르다)'의 활용형."]],x:"봄 경치가 사람의 솜씨로는 이룰 수 없을 만큼 정교하다는 감탄이다. 의문형 대구로 예찬을 강조한다.",t:"'ᄆᆞᆯ아'를 '말려서'로 풀지 않도록 한다. 옷감을 자르는 '마름질'의 뜻이다.",k:["설의","대구"]},
+{n:11,p:"본사 1",o:"造化神功이 物物마다 헌ᄉᆞᄅᆞᆸ다",m:"조화신공(造化神功)이 물물(物物)마다 헌사롭다",g:"조물주의 신비로운 솜씨가 사물마다 야단스럽게 화려하구나.",v:[["조화신공","조물주의 신묘한 솜씨."],["헌ᄉᆞᄅᆞᆸ다","야단스럽다, 호화롭다 정도로 풀이되는 옛말."]],x:"10행의 감탄을 '조물주의 솜씨'로 정리한다. 자연을 인간을 넘어선 질서와 아름다움으로 예찬한다.",t:"일부 자료에 '한사롭다'로 옮긴 경우가 있으나 원문은 '헌ᄉᆞᄅᆞᆸ다'이다.",k:["예찬"]},
+{n:12,p:"본사 1",o:"수풀에 우ᄂᆞᆫ 새ᄂᆞᆫ 春氣ᄅᆞᆯ ᄆᆞᆺ내 계워 소ᄅᆡ마다 嬌態로다",m:"수풀에 우는 새는 춘기(春氣)를 끝내 못 이겨 소리마다 교태(嬌態)로다",g:"수풀에서 우는 새는 봄기운을 끝내 이기지 못하여 소리마다 아양을 부리는구나.",v:[["ᄆᆞᆺ내 계워","끝내 이기지 못하여."],["교태","아양을 부리는 태도."]],x:"봄기운에 겨워 견디지 못하는 것은 사실 화자이다. 화자의 흥을 새에게 옮겨 실은 감정 이입이자, 새에게 사람의 태도(교태)를 부여한 의인이다. 이 행은 다른 행과 달리 3구로 되어 있어 작품 전체가 79구가 된다.",t:"감정 이입(화자의 정서 → 대상)과 13행의 물아일체(대상과 나의 합일)를 순서대로 연결한다.",k:["감정 이입","의인","청각적 이미지"]},
+{n:13,p:"본사 1",o:"物我一體어니 興이ᄋᆡ 다ᄅᆞᆯ소냐",m:"물아일체(物我一體)어니 흥(興)이야 다를소냐",g:"자연과 내가 한 몸이니 흥이야 다르겠느냐.",v:[["물아일체","자연물과 내가 하나가 됨."]],x:"새의 흥과 나의 흥이 다르지 않다는 설의로 자연과 자아가 하나 되는 경지를 직접 진술한다. 본사 1의 정서적 정점이다.",t:"'물아일체'는 시어이면서 주제 개념이다. 12행을 근거로 서술형으로 묻기 좋다.",k:["설의","물아일체"]},
+{n:14,p:"본사 1",o:"柴扉예 거러 보고 亭子애 안자 보니",m:"시비(柴扉)에 걸어 보고 정자(亭子)에 앉아 보니",g:"사립문 근처를 걸어 보기도 하고 정자에 앉아 보기도 하니,",v:[["시비","사립문."]],x:"초가 안에서 바깥으로 나오는 첫 공간 이동이다. 걷기와 앉기를 나란히 놓아 한가로운 동작을 보여 준다.",t:"공간 이동 ① 수간모옥 → 시비·정자.",k:["대구","공간 이동"]},
+{n:15,p:"본사 1",o:"逍遙吟詠ᄒᆞ야 山日이 寂寂ᄒᆞᆫᄃᆡ",m:"소요음영(逍遙吟詠)하여 산일(山日)이 적적(寂寂)한데",g:"이리저리 거닐며 시를 읊조리는데, 산속의 하루는 고요하기만 한데,",v:[["소요","슬슬 거닐어 다님."],["음영","시가를 읊음."],["적적하다","조용하고 쓸쓸하다."]],x:"'적적'은 외로움의 괴로움이 아니라 속세의 소란이 없는 고요함이다. 화자는 이 고요를 즐긴다.",t:"'적적하다', '혼자로다'를 고독의 슬픔으로 읽지 않도록 한다.",k:["한적"]},
+{n:16,p:"본사 1",o:"閒中眞味ᄅᆞᆯ 알 니 업시 호재로다",m:"한중진미(閒中眞味)를 알 이 없이 혼자로다",g:"한가한 가운데의 참된 맛을 아는 이 없이 나 혼자로구나.",v:[["한중진미","한가함 속의 참된 맛."],["호재로다","혼자로구나."]],x:"자연의 참맛을 아는 사람이 자신뿐이라는 자부심이다. 4행과 호응한다. 몰라주는 쓸쓸함보다 남들이 모르는 즐거움을 홀로 누리는 만족감에 가깝다.",t:"이 '혼자'의 즐거움이 17행에서 이웃을 부르는 행동으로 이어진다(혼자 즐기기 아까운 마음).",k:["영탄","자부"]},
+{n:17,p:"본사 2",o:"이바 니웃드라 山水 구경 가쟈스라",m:"이봐 이웃들아 산수(山水) 구경 가자스라",g:"여보게 이웃들아, 산수 구경을 가자꾸나.",v:[["이바","이봐. 부르는 말."],["니웃드라","이웃들아."],["가쟈스라","가자꾸나."]],x:"돈호와 청유형으로 독백에서 권유로 어조가 바뀐다. 1행에서 속세 사람을 부른 것과 달리, 함께 자연을 누릴 이웃을 부른다.",t:"1행의 청자(속세 사람)와 17행의 청자(이웃)를 비교하게 한다.",k:["돈호","청유"]},
+{n:18,p:"본사 2",o:"踏靑으란 오ᄂᆞᆯ ᄒᆞ고 浴沂란 來日ᄒᆞ새",m:"답청(踏靑)일랑 오늘 하고 욕기(浴沂)란 내일 하세",g:"파릇한 풀을 밟으며 노는 일은 오늘 하고, 냇물에 목욕하는 일은 내일 하세.",v:[["답청","봄에 파랗게 돋은 풀을 밟으며 거니는 일."],["욕기","기수(沂水)에서 목욕함. 《논어》 〈선진〉에서 증점이 늦봄에 기수에서 목욕하고 바람 쐬며 노래하고 돌아오겠다고 한 데서 온 말."]],x:"'욕기'는 공자가 감탄한 증점의 소박한 즐거움을 끌어온 고사이다. 자신의 풍류를 유학의 이상과 연결해 정당성을 부여한다.",t:"",k:["대구","고사"]},
+{n:19,p:"본사 2",o:"아ᄎᆞᆷ에 採山ᄒᆞ고 나조ᄒᆡ 釣水ᄒᆞ새",m:"아침에 채산(採山)하고 저녁에 조수(釣水)하세",g:"아침에는 산나물을 캐고 저녁에는 낚시를 하세.",v:[["채산","산나물을 캠."],["나조ᄒᆡ","저녁에."],["조수","물에서 낚시함."]],x:"아침/저녁, 산/물의 대구로 자연 속 하루를 압축한다. 18행(오늘/내일)과 함께 즐거움이 끝없이 이어질 것을 보여 준다.",t:"고어 '나조ᄒᆡ(저녁에)'를 확인한다.",k:["대구","고어"]},
+{n:20,p:"본사 2",o:"ᄀᆞᆺ 괴여 닉은 술을 葛巾으로 밧타 노코",m:"갓 괴어 익은 술을 갈건(葛巾)으로 걸러 놓고",g:"막 발효되어 익은 술을 칡베 두건으로 걸러 놓고,",v:[["괴다","술 따위가 발효하여 거품이 부걱부걱 솟아오르다."],["갈건","칡 섬유로 짠 두건."],["밧타","밭아. 체 따위로 걸러."]],x:"도연명이 머리에 쓴 갈건으로 술을 걸렀다는 일화를 떠올리게 한다. 격식보다 흥을 따르는 은자의 소탈함이다.",t:"",k:["고사","풍류"]},
+{n:21,p:"본사 2",o:"곳나모 가지 것거 수 노코 먹으리라",m:"꽃나무 가지 꺾어 수(數) 놓고 먹으리라",g:"꽃나무 가지를 꺾어 마신 잔 수를 세며 먹으리라.",v:[["수 노코","수를 놓고, 곧 잔 수를 세며."]],x:"술잔 수를 꽃가지로 세는 멋스러운 행동이다. 자연물이 풍류의 도구가 되어 자연과 생활이 어우러진다.",t:"정철 「장진주사」의 '곳 것거 산(算) 노코'와 비교해 볼 만하다.",k:["풍류"]},
+{n:22,p:"본사 2",o:"和風이 건ᄃᆞᆺ 부러 綠水ᄅᆞᆯ 건너오니",m:"화풍(和風)이 건듯 불어 녹수(綠水)를 건너오니",g:"화창한 봄바람이 문득 불어 푸른 물을 건너오니,",v:[["화풍","화창한 바람."],["건ᄃᆞᆺ","문득, 가볍게."]],x:"바람이 꽃향기와 꽃잎을 화자에게 실어 오는 연결 고리가 된다.",t:"",k:["촉각적 이미지"]},
+{n:23,p:"본사 2",o:"淸香은 잔에 지고 落紅은 옷새 진다",m:"청향(淸香)은 잔에 지고 낙홍(落紅)은 옷에 진다",g:"맑은 향기는 술잔에 스며들고 붉은 꽃잎은 옷 위에 떨어진다.",v:[["청향","맑은 향기."],["낙홍","떨어지는 붉은 꽃잎."],["지다","앞의 '지고'는 배어들다, 뒤의 '진다'는 떨어지다."]],x:"같은 '지다'를 다른 뜻으로 짝지은 대구이다. 후각(청향)과 시각(낙홍)이 어울리며, 자연이 화자의 잔과 옷으로 스며들어 경계가 사라진다.",t:"두 '지다'의 뜻 차이를 물어 본다.",k:["대구","후각적 이미지","시각적 이미지"]},
+{n:24,p:"본사 2",o:"樽中이 뷔엿거ᄃᆞᆫ 날ᄃᆞ려 알외여라",m:"준중(樽中)이 비었거든 날더러 아뢰어라",g:"술동이가 비었거든 나에게 알려라.",v:[["준중","술동이 안."],["알외다","아뢰다, 알리다."]],x:"흥이 그치지 않기를 바라는 마음이다. 말을 듣는 이는 다음 행의 심부름하는 아이이다.",t:"",k:["풍류"]},
+{n:25,p:"본사 2",o:"小童 아ᄒᆡᄃᆞ려 酒家에 술을 믈어",m:"소동(小童) 아이더러 주가(酒家)에 술을 물어",g:"심부름하는 아이에게 술집에 가서 술을 물어 (사 오게 하여),",v:[["소동","심부름하는 아이."],["주가","술집."]],x:"술이 떨어지자 더 구해 오게 하는 장면으로, 흥이 계속 이어진다.",t:"",k:["풍류"]},
+{n:26,p:"본사 2",o:"얼운은 막대 집고 아ᄒᆡᄂᆞᆫ 술을 메고",m:"어른은 막대 짚고 아이는 술을 메고",g:"어른(나)은 지팡이를 짚고 아이는 술을 메고,",v:[["얼운","어른."]],x:"어른/아이, 막대/술의 대구가 한 폭의 산수 인물화 같은 장면을 만든다.",t:"",k:["대구","시각적 이미지"]},
+{n:27,p:"본사 2",o:"微吟緩步ᄒᆞ야 시냇ᄀᆞ의 호자 안자",m:"미음완보(微吟緩步)하여 시냇가에 혼자 앉아",g:"나직이 읊조리며 천천히 걸어 시냇가에 혼자 앉아,",v:[["미음","작은 소리로 읊음."],["완보","천천히 걸음."]],x:"공간 이동 ② 정자 → 시냇가. 이웃을 불렀지만 '혼자' 앉는다는 점에서, 자연을 즐기는 중심은 끝까지 화자임이 드러난다.",t:"15행 '소요음영'과 27행 '미음완보'를 비슷한 뜻의 한자 성어 짝으로 함께 정리한다.",k:["공간 이동"]},
+{n:28,p:"본사 2",o:"明沙 조ᄒᆞᆫ 믈에 잔 시어 부어 들고",m:"명사(明沙) 깨끗한 물에 잔 씻어 부어 들고",g:"고운 모래가 비치는 깨끗한 물에 잔을 씻어 술을 부어 들고,",v:[["명사","깨끗하고 고운 모래."],["조ᄒᆞᆫ","깨끗한."],["시어","씻어."]],x:"맑은 물에 잔을 씻는 행동이 자연의 깨끗함과 화자의 청정한 마음을 함께 드러낸다.",t:"'조ᄒᆞᆫ'은 '좋은'이 아니라 '깨끗한'이다. 옛말에서 '좋다(好)'는 '됴ᄒᆞ다'로 적었다.",k:["고어","시각적 이미지"]},
+{n:29,p:"본사 2",o:"淸流ᄅᆞᆯ 굽어보니 ᄯᅥ오ᄂᆞ니 桃花ㅣ로다",m:"청류(淸流)를 굽어보니 떠오는 것이 도화(桃花)로다",g:"맑은 시냇물을 굽어보니 떠내려오는 것은 복숭아꽃이로구나.",v:[["청류","맑게 흐르는 물."]],x:"흘러오는 복숭아꽃은 도연명 「도화원기」에서 어부가 복숭아꽃 숲을 따라가 무릉도원을 찾은 이야기를 떠올리게 하는 매개물이다.",t:"",k:["시각적 이미지","고사"]},
+{n:30,p:"본사 2",o:"武陵이 갓갑도다 져 ᄆᆡ이 긘 거인고",m:"무릉(武陵)이 가깝도다 저 들이 그것인가",g:"무릉도원이 가깝구나. 저 들이 바로 그곳인가.",v:[["무릉","무릉도원. 이상향."],["ᄆᆡ","들(野)."],["긘","그것인."]],x:"눈앞의 자연을 이상향과 겹쳐 놓는 최상의 예찬이다. 이상향은 먼 곳이 아니라 지금 화자가 사는 곳 가까이에 있다.",t:"'ᄆᆡ'는 대개 '들(들판)'로 풀이하나 '산'으로 옮긴 해설도 있다. 시험에서는 사용 교재의 현대어 풀이를 따른다.",k:["설의","고사"]},
+{n:31,p:"본사 2",o:"松間 細路에 杜鵑花ᄅᆞᆯ 부치 들고",m:"송간(松間) 세로(細路)에 두견화(杜鵑花)를 붙들어 들고",g:"소나무 사이 좁은 길에서 진달래꽃을 붙들어 들고,",v:[["송간 세로","소나무 사이로 난 좁은 길."],["두견화","진달래꽃."]],x:"시냇가에서 산 위로 오르는 이동 과정이다. 손에 든 꽃이 봄의 흥을 이어 준다.",t:"",k:["공간 이동"]},
+{n:32,p:"본사 2",o:"峰頭에 급피 올나 구름 소긔 안자 보니",m:"봉두(峰頭)에 급히 올라 구름 속에 앉아 보니",g:"산봉우리에 급히 올라 구름 속에 앉아 보니,",v:[["봉두","산봉우리 꼭대기."]],x:"공간 이동 ③ 시냇가 → 봉두. 가장 높은 곳에서 내려다보는 부감(俯瞰)의 시선이 시작된다. '급히'에서 흥이 고조된 화자의 들뜬 마음을 읽을 수 있다.",t:"",k:["공간 이동"]},
+{n:33,p:"본사 2",o:"千村萬落이 곳곳이 버려 잇ᄂᆡ",m:"천촌만락(千村萬落)이 곳곳이 벌여 있네",g:"수많은 마을이 곳곳에 펼쳐져 있네.",v:[["천촌만락","수많은 마을."],["버려","벌여. 펼쳐 놓아."]],x:"시야가 넓어지면서 개인의 공간(초가·정자·시냇가)에서 세계 전체로 확장된다.",t:"",k:["시각적 이미지"]},
+{n:34,p:"본사 2",o:"煙霞日輝ᄂᆞᆫ 錦繡ᄅᆞᆯ 재폇ᄂᆞᆫᄃᆞᆺ",m:"연하일휘(煙霞日輝)는 금수(錦繡)를 펼쳐 놓은 듯",g:"안개와 노을과 햇빛은 수놓은 비단을 펼쳐 놓은 듯하고,",v:[["연하","안개와 노을."],["일휘","햇빛."],["금수","수놓은 비단."],["재폇ᄂᆞᆫᄃᆞᆺ","펼쳐 놓은 듯."]],x:"'~ᄃᆞᆺ'을 쓴 직유로 봄 들판의 화려한 빛깔을 비단에 빗댄다.",t:"작품의 대표 직유이다.",k:["직유","시각적 이미지"]},
+{n:35,p:"본사 2",o:"엇그제 검은 들이 봄빗도 有餘ᄒᆞᆯ샤",m:"엊그제 검은 들이 봄빛도 유여(有餘)할샤",g:"엊그제까지 거무스름하던 들판에 봄빛이 넘쳐흐르는구나.",v:[["유여하다","넉넉하여 남음이 있다."],["-ᄒᆞᆯ샤","감탄을 나타내는 어미."]],x:"겨울의 '검은 들'과 봄빛 가득한 들의 대비로 계절 변화의 감격을 영탄한다. 본사가 여기서 마무리된다.",t:"",k:["영탄","대조"]},
+{n:36,p:"결사",o:"功名도 날 ᄭᅴ우고 富貴도 날 ᄭᅴ우니",m:"공명(功名)도 날 꺼리고 부귀(富貴)도 날 꺼리니",g:"공명도 나를 꺼리고 부귀도 나를 꺼리니,",v:[["ᄭᅴ우다","꺼리다."]],x:"실제로는 화자가 공명과 부귀를 멀리한 것인데, 공명과 부귀가 화자를 꺼린다고 뒤집어 표현했다(주객전도). 세속적 가치에 대한 초연함을 여유 있게 드러낸다.",t:"'누가 누구를 멀리하는가'를 물어 주객전도를 확인한다.",k:["주객전도","의인","대구"]},
+{n:37,p:"결사",o:"淸風明月 外예 엇던 벗이 잇ᄉᆞ올고",m:"청풍명월(淸風明月) 외(外)에 어떤 벗이 있사올꼬",g:"맑은 바람과 밝은 달 외에 어떤 벗이 있겠는가.",v:[["청풍명월","맑은 바람과 밝은 달."]],x:"설의로 자연만이 참된 벗이라는 뜻을 강조한다. 6행 '풍월주인'과 호응한다.",t:"",k:["설의","대유"]},
+{n:38,p:"결사",o:"簞瓢陋巷에 흣튼 혜음 아니ᄒᆞᄂᆡ",m:"단표누항(簞瓢陋巷)에 허튼 생각 아니 하네",g:"소박한 음식과 누추한 거처에서도 헛된 생각은 하지 않네.",v:[["단표누항","대그릇의 밥과 표주박의 물, 누추한 거리. 《논어》 〈옹야〉에서 공자가 안회를 칭찬한 대목에서 온 말."],["흣튼 혜음","허튼 생각."]],x:"안회의 고사를 끌어와 가난 속에서도 도를 즐기는 안빈낙도를 드러낸다.",t:"",k:["고사","안빈낙도"]},
+{n:39,p:"결사",o:"아모타 百年行樂이 이만ᄒᆞᆫᄃᆞᆯ 엇지ᄒᆞ리",m:"아무튼 백년행락(百年行樂)이 이만한들 어찌하리",g:"아무튼 한평생 즐겁게 지내는 일이 이만하면 족하지 않겠는가.",v:[["아모타","아무튼."],["백년행락","한평생 즐겁게 지냄."]],x:"'아모타(3) / 백년행락이(5) / 이만ᄒᆞᆫᄃᆞᆯ(4) / 엇지ᄒᆞ리(4)'로 시조 종장의 음수율과 비슷하여 정격 가사로 분류된다. 설의로 삶에 대한 만족을 확인하며 끝맺는다.",t:"정격 가사의 근거를 이 행으로 설명한다.",k:["설의","정격 가사"]}
+];
+const PARTS={"서사":"풍월주인으로서의 자부심","본사 1":"봄 경치 완상과 물아일체의 흥","본사 2":"산수 구경, 음주자적, 등고부감","결사":"안빈낙도의 삶에 대한 만족"};
+const QUIZ=[
+{q:"3행 '날만ᄒᆞᆫ 이 하건마ᄂᆞᆫ'의 '하다'의 뜻은?",o:["행하다","많다","크다","높다"],a:1,e:"옛말 '하다'는 '많다'의 뜻이다."},
+{q:"주객전도의 표현이 쓰인 행은?",o:["6행 풍월주인 되었어라","13행 물아일체어니","36행 공명도 날 꺼리고","39행 백년행락이"],a:2,e:"화자가 부귀공명을 멀리한 것을 부귀공명이 화자를 꺼린다고 뒤집었다."},
+{q:"화자의 공간 이동 순서로 알맞은 것은?",o:["시냇가 → 정자 → 봉두 → 수간모옥","수간모옥 → 시비·정자 → 시냇가 → 봉두","봉두 → 시냇가 → 정자 → 수간모옥","정자 → 수간모옥 → 봉두 → 시냇가"],a:1,e:"좁고 낮은 곳에서 넓고 높은 곳으로 이동하며 시야가 확장된다."},
+{q:"화자의 흥을 옮겨 실은 감정 이입의 대상은?",o:["수풀에 우는 새","떠오는 도화","천촌만락","소동 아이"],a:0,e:"12행의 새는 봄기운을 못 이겨 교태롭게 우는데, 이는 화자의 흥을 투영한 것이다."},
+{q:"고사와 인물의 연결이 바르지 않은 것은?",o:["욕기 – 증점","무릉 – 도연명","단표누항 – 도연명","갈건 – 도연명"],a:2,e:"단표누항은 《논어》에서 공자가 안회를 칭찬한 대목에서 나온 말이다."},
+{q:"28행 '明沙 조ᄒᆞᆫ 믈'의 '조ᄒᆞᆫ'의 뜻은?",o:["좋은","조용한","깨끗한","좁은"],a:2,e:"'조ᄒᆞ다'는 '깨끗하다'. '좋다'는 옛말로 '됴ᄒᆞ다'였다."},
+{q:"「상춘곡」을 정격 가사로 보는 근거는?",o:["전체가 4음보로 되어 있어서","마지막 행이 시조 종장의 음수율과 비슷해서","서사·본사·결사로 나뉘어서","고사를 많이 인용해서"],a:1,e:"39행 '아모타(3) 백년행락이(5) 이만ᄒᆞᆫᄃᆞᆯ(4) 엇지ᄒᆞ리(4)'."},
+{q:"23행 '청향은 잔에 지고 낙홍은 옷에 진다'의 두 '지다'의 뜻을 순서대로 고르면?",o:["떨어지다 – 배어들다","배어들다 – 떨어지다","사라지다 – 쌓이다","지우다 – 지다(패하다)"],a:1,e:"향기는 잔에 스며들고(배어들고), 꽃잎은 옷에 떨어진다."},
+{q:"15–16행 '산일이 적적한데 … 혼자로다'에 나타난 정서는?",o:["임을 잃은 슬픔","세상에서 소외된 고독","한가로움의 참맛을 홀로 누리는 만족","속세로 돌아가고 싶은 그리움"],a:2,e:"고요함과 '혼자'는 슬픔이 아니라 남이 모르는 즐거움을 누리는 자부·만족이다."},
+{q:"한국민족문화대백과사전이 소개하는 「상춘곡」에 대한 학계의 논란으로 알맞은 것은?",o:["작품이 한문으로만 쓰였다는 주장","가사 문학의 효시인지와 작자가 정극인인지에 대한 의문","결사가 후대에 덧붙여졌다는 주장","작품의 계절이 가을이라는 주장"],a:1,e:"「서왕가」 효시설, 어휘·형식·문집 간행 시기(1786)를 근거로 한 작자 의문설이 있으며, 반론도 있다."}
+];
+const SORT=[["홍진","w"],["공명","w"],["부귀","w"],["산림","n"],["수간모옥","n"],["벽계수","n"],["송죽","n"],["풍월주인","n"],["청풍명월","n"],["단표누항","n"],["무릉","n"]];
+
+(()=>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+// verses
+let html="",last="";
+VERSES.forEach(v=>{
+ if(v.p!==last){html+=`<h3 class="part" data-part-head="${v.p}">${v.p}<small>${PARTS[v.p]}</small></h3>`;last=v.p}
+ const id="v"+String(v.n).padStart(2,"0");
+ html+=`<article class="verse" id="${id}" data-part="${v.p}"><header><p class="old"><span class="num">${String(v.n).padStart(2,"0")}</span>${esc(v.o)}</p><p class="mod">${esc(v.m)}</p></header><div class="verse-body"><p><strong>풀이 </strong>${esc(v.g)}</p><p><strong>어휘 </strong>${v.v.map(w=>`<strong>${esc(w[0])}</strong> ${esc(w[1])}`).join("&nbsp;&nbsp;")}</p><p><strong>해설 </strong>${esc(v.x)}</p><div class="tags">${v.k.map(k=>`<span class="tag">${esc(k)}</span>`).join("")}</div></div>${v.t?`<aside class="teaching"><p><strong>포인트 </strong>${esc(v.t)}</p></aside>`:""}</article>`;
+});
+$("#verses").innerHTML=html;
+$("#verse-index").innerHTML=VERSES.map(v=>{const n=String(v.n).padStart(2,"0");return `<a href="#v${n}">${n}</a>`}).join("");
+function wrapOld(root){const re=/[^\s'"·,.()（）《》〈〉「」\/]*[ᄀ-ᇿꥠ-꥿ힰ-퟿][^\s'"·,.()（）《》〈〉「」\/]*/g;
+ const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest(".old,.oldtxt,script,style,svg")?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});const ns=[];while(w.nextNode())ns.push(w.currentNode);
+ ns.forEach(t=>{const s=t.nodeValue;if(!re.test(s))return;re.lastIndex=0;const f=document.createDocumentFragment();let last=0,m;while((m=re.exec(s))){f.append(s.slice(last,m.index));const sp=document.createElement("span");sp.className="oldtxt";sp.textContent=m[0];f.append(sp);last=m.index+m[0].length}f.append(s.slice(last));t.replaceWith(f)})}
+wrapOld(document.querySelector("main"));
+const cards=$$(".verse"),idx=$$("#verse-index a"),heads=$$(".part");
+const orig=cards.map(c=>c.innerHTML);
+let part="all";
+function filter(){
+ const q=$("#verse-search").value.trim().normalize("NFKC").toLocaleLowerCase();let n=0;
+ cards.forEach((c,i)=>{c.innerHTML=orig[i];const okP=part==="all"||c.dataset.part===part;const okQ=!q||c.textContent.normalize("NFKC").toLocaleLowerCase().includes(q);const ok=okP&&okQ;c.hidden=!ok;idx[i].hidden=!ok;if(ok){n++;if(q)hl(c,q)}});
+ heads.forEach(h=>{h.hidden=!cards.some(c=>!c.hidden&&c.dataset.part===h.dataset.partHead)});
+ $("#search-status").textContent=(q||part!=="all")?`검색 결과 ${n} / 39행`:"전체 39행";
+}
+function hl(root,q){const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
+ nodes.forEach(t=>{const s=t.nodeValue,low=s.normalize("NFKC").toLocaleLowerCase();const i=low.indexOf(q);if(i<0||low.length!==s.length)return;const m=document.createElement("mark");const r=document.createRange();r.setStart(t,i);r.setEnd(t,i+q.length);r.surroundContents(m)})}
+$("#verse-search").addEventListener("input",filter);
+$("#search-clear").addEventListener("click",()=>{$("#verse-search").value="";filter();$("#verse-search").focus()});
+$$("#filters button").forEach(b=>b.addEventListener("click",()=>{part=b.dataset.part;$$("#filters button").forEach(x=>x.setAttribute("aria-pressed",x===b));filter()}));
+$("#point-toggle").addEventListener("change",e=>document.body.classList.toggle("hide-points",!e.target.checked));
+addEventListener("hashchange",()=>{const t=document.getElementById(location.hash.slice(1));if(t&&t.classList.contains("verse")&&t.hidden){$("#verse-search").value="";part="all";$$("#filters button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.part==="all"));filter();t.scrollIntoView()}});
+// mode
+function setMode(m){document.body.classList.remove("mode-both","mode-old","mode-mod");document.body.classList.add("mode-"+m);$$("[data-mode]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.mode===m));store.set("sc-mode",m)}
+$$("[data-mode]").forEach(b=>b.addEventListener("click",()=>setMode(b.dataset.mode)));
+setMode(store.get("sc-mode")||"both");
+// font
+let size=+store.get("sc-size")||16;const applySize=()=>{document.documentElement.style.fontSize=size+"px";store.set("sc-size",size)};applySize();
+$("#font-up").addEventListener("click",()=>{size=Math.min(22,size+1);applySize()});
+$("#font-down").addEventListener("click",()=>{size=Math.max(14,size-1);applySize()});
+// theme
+const th=store.get("sc-theme");if(th)document.documentElement.dataset.theme=th;
+$("#theme").addEventListener("click",()=>{const cur=document.documentElement.dataset.theme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");const nx=cur==="dark"?"light":"dark";document.documentElement.dataset.theme=nx;store.set("sc-theme",nx)});
+$("#print-page").addEventListener("click",()=>{$$("details").forEach(d=>d.open=true);window.print()});
+// progress + scrollspy
+const secs=$$("main h2[id]"),toc=$$(".toc a");
+addEventListener("scroll",()=>{const h=document.documentElement;$("#progress").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%";
+ let cur=secs[0].id;secs.forEach(s=>{if(s.getBoundingClientRect().top<120)cur=s.id});toc.forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+cur))},{passive:true});
+// sort activity
+const pool=$("#pool");let sel=null,done=0;
+function buildSort(){pool.innerHTML="";$$(".bin .pool").forEach(p=>p.innerHTML="");done=0;sel=null;$("#sort-status").textContent="";
+ [...SORT].sort(()=>Math.random()-.5).forEach(([w,b])=>{const el=document.createElement("button");el.className="word";el.type="button";el.textContent=w;el.dataset.b=b;
+  el.addEventListener("click",()=>{if(el.parentElement!==pool)return;$$(".word.sel").forEach(x=>x.classList.remove("sel"));sel=el;el.classList.add("sel")});pool.appendChild(el)})}
+$$(".bin").forEach(bin=>{const drop=()=>{if(!sel)return;const ok=sel.dataset.b===bin.dataset.bin;sel.classList.remove("sel");
+ if(ok){sel.classList.add("right");bin.querySelector(".pool").appendChild(sel);done++;$("#sort-status").textContent=done===SORT.length?"모두 맞혔습니다! 단표누항이 왜 자연 쪽인지 토론해 보세요.":`정답 · ${done} / ${SORT.length}`}
+ else{const s=sel;s.classList.add("wrong");setTimeout(()=>s.classList.remove("wrong"),700);$("#sort-status").textContent=`'${s.textContent}'은(는) 다른 칸입니다. 다시 생각해 보세요.`}sel=null};
+ bin.addEventListener("click",drop);bin.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();drop()}})});
+$("#sort-reset").addEventListener("click",buildSort);buildSort();
+// quiz
+function buildQuiz(){let answered=0,correct=0;
+ $("#quiz").innerHTML=QUIZ.map((it,i)=>`<div class="quiz-item"><p class="q">${i+1}. ${esc(it.q)}</p><div class="opts">${it.o.map((o,j)=>`<button type="button" data-i="${i}" data-j="${j}">${"①②③④"[j]} ${esc(o)}</button>`).join("")}</div><p class="explain" hidden></p></div>`).join("");
+ wrapOld($("#quiz"));
+ const upd=()=>{$("#score-text").textContent=answered===QUIZ.length?`완료 · ${correct} / ${QUIZ.length} 정답`:`${answered} / ${QUIZ.length} 문항 풀이 · 정답 ${correct}`};upd();
+ $$("#quiz .quiz-item").forEach((box,i)=>{box.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{if(box.dataset.done)return;box.dataset.done=1;answered++;
+  const j=+b.dataset.j,a=QUIZ[i].a;if(j===a){correct++;b.classList.add("correct")}else{b.classList.add("incorrect");box.querySelectorAll("button")[a].classList.add("correct")}
+  const ex=box.querySelector(".explain");ex.hidden=false;ex.textContent=(j===a?"정답입니다. ":`정답은 ${"①②③④"[a]}입니다. `)+QUIZ[i].e;upd()}))})}
+$("#quiz-reset").addEventListener("click",buildQuiz);buildQuiz();
+})();
+</script>
+</body>
+</html>
